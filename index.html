@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Canvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="toolbar">
+            <div class="tool-group">
+                <button id="pencil" class="tool active">✏️</button>
+                <button id="rectangle" class="tool">⬜</button>
+                <button id="circle" class="tool">⭕</button>
+                <button id="text" class="tool">T</button>
+                <button id="eraser" class="tool">🧹</button>
+            </div>
+            <div class="color-group">
+                <input type="color" id="colorPicker" value="#000000">
+                <input type="range" id="lineWidth" min="1" max="50" value="5">
+            </div>
+            <div class="action-group">
+                <button id="clear">Clear Canvas</button>
+                <button id="save">Save Drawing</button>
+            </div>
+        </div>
+        <canvas id="drawingCanvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
